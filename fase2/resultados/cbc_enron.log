@@ -1,0 +1,55 @@
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /usr/local/lib/python3.13/dist-packages/pulp/solverdir/cbc/linux/64/cbc /tmp/97557afea48642668715e6ccb99040a0-pulp.mps -max -sec 600 -timeMode elapsed -branch -printingOptions all -solution /tmp/97557afea48642668715e6ccb99040a0-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 213648 COLUMNS
+At line 932902 RHS
+At line 1146546 BOUNDS
+At line 1219579 ENDATA
+Problem MODEL has 213643 rows, 73032 columns and 502911 elements
+Coin0008I MODEL read with 0 errors
+seconds was changed from 1e+100 to 600
+Option for timeMode changed from cpu to elapsed
+Continuous objective value is 2042.81 - 51.89 seconds
+Cgl0003I 0 fixed, 0 tightened bounds, 68951 strengthened rows, 0 substitutions
+Cgl0003I 0 fixed, 0 tightened bounds, 1378 strengthened rows, 0 substitutions
+Cgl0004I processed model has 213642 rows, 73032 columns (73032 integer (73032 of which binary)) and 573189 elements
+Cbc0038I Initial state - 1369 integers unsatisfied sum - 456.038
+Cbc0038I Pass   1: (410.08 seconds) suminf.   53.00000 (106) obj. 0 iterations 55032
+Cbc0038I Pass   2: (417.04 seconds) suminf.   53.00000 (106) obj. 0 iterations 772
+Cbc0038I Pass   3: (463.45 seconds) suminf.   81.50000 (163) obj. 4.22914 iterations 6309
+Cbc0038I Pass   4: (475.68 seconds) suminf.   53.00000 (106) obj. 0 iterations 4657
+Cbc0038I Pass   5: (486.77 seconds) suminf.   52.50000 (105) obj. 0.0634548 iterations 996
+Cbc0038I Pass   6: (488.69 seconds) suminf.   52.00000 (104) obj. 0 iterations 331
+Cbc0038I Pass   7: (493.77 seconds) suminf.   52.00000 (104) obj. 0 iterations 741
+Cbc0038I Pass   8: (527.54 seconds) suminf.   71.50000 (143) obj. -10.8963 iterations 4497
+Cbc0038I No solution found this major pass
+Cbc0038I After 527.56 seconds - Feasibility pump exiting - took 378.14 seconds
+Cbc0020I Exiting on maximum time
+Cbc0005I Partial search - best objective 1e+50 (best possible -2042.8114), took 0 iterations and 0 nodes (528.04 seconds)
+Cbc0035I Maximum depth 0, 0 variables fixed on reduced cost
+Cuts at root node changed objective from -2042.81 to -2042.81
+Probing was tried 0 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.000 seconds)
+Gomory was tried 0 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.000 seconds)
+Knapsack was tried 0 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.000 seconds)
+Clique was tried 0 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.000 seconds)
+MixedIntegerRounding2 was tried 0 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.000 seconds)
+FlowCover was tried 0 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.000 seconds)
+TwoMirCuts was tried 0 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.000 seconds)
+ZeroHalf was tried 0 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.000 seconds)
+
+Result - Stopped on time limit
+
+No feasible solution found
+Upper bound:                    2042.811
+Enumerated nodes:               0
+Total iterations:               0
+Time (CPU seconds):             510.78
+Time (Wallclock seconds):       528.07
+
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       511.88   (Wallclock seconds):       529.30
+

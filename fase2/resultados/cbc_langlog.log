@@ -1,0 +1,45 @@
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /usr/local/lib/python3.13/dist-packages/pulp/solverdir/cbc/linux/64/cbc /tmp/11fc5432bfc04682a2b8f6ae9da8e5d0-pulp.mps -max -sec 600 -timeMode elapsed -branch -printingOptions all -solution /tmp/11fc5432bfc04682a2b8f6ae9da8e5d0-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 613355 COLUMNS
+At line 2672321 RHS
+At line 3285672 BOUNDS
+At line 3493796 ENDATA
+Problem MODEL has 613350 rows, 208123 columns and 1440144 elements
+Coin0008I MODEL read with 0 errors
+seconds was changed from 1e+100 to 600
+Option for timeMode changed from cpu to elapsed
+Continuous objective value is 322.268 - 148.19 seconds
+Cgl0003I 0 fixed, 0 tightened bounds, 34556 strengthened rows, 0 substitutions
+Cgl0003I 0 fixed, 0 tightened bounds, 100500 strengthened rows, 0 substitutions
+Cgl0003I 0 fixed, 0 tightened bounds, 67592 strengthened rows, 0 substitutions
+Cgl0004I processed model has 613349 rows, 208123 columns (208123 integer (208123 of which binary)) and 1642719 elements
+Cbc0020I Exiting on maximum time
+Cbc0005I Partial search - best objective 1e+50 (best possible -322.26849), took 0 iterations and 0 nodes (3325.01 seconds)
+Cbc0035I Maximum depth 0, 0 variables fixed on reduced cost
+Cuts at root node changed objective from -322.268 to -322.268
+Probing was tried 0 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.000 seconds)
+Gomory was tried 0 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.000 seconds)
+Knapsack was tried 0 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.000 seconds)
+Clique was tried 0 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.000 seconds)
+MixedIntegerRounding2 was tried 0 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.000 seconds)
+FlowCover was tried 0 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.000 seconds)
+TwoMirCuts was tried 0 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.000 seconds)
+ZeroHalf was tried 0 times and created 0 cuts of which 0 were active after adding rounds of cuts (0.000 seconds)
+
+Result - Stopped on time limit
+
+No feasible solution found
+Upper bound:                    322.268
+Enumerated nodes:               0
+Total iterations:               0
+Time (CPU seconds):             3199.62
+Time (Wallclock seconds):       3325.07
+
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       3203.62   (Wallclock seconds):       3329.62
+
